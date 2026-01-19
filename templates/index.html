@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        input { padding: 5px; margin: 5px 0; width: 100px; }
+        button { padding: 5px 10px; }
+    </style>
+</head>
+<body>
+    <h1>House Price Prediction</h1>
+    <form method="POST">
+        <label>Feature 1:</label><br><input type="text" name="feature1"><br>
+        <label>Feature 2:</label><br><input type="text" name="feature2"><br>
+        <label>Feature 3:</label><br><input type="text" name="feature3"><br>
+        <label>Feature 4:</label><br><input type="text" name="feature4"><br>
+        <label>Feature 5:</label><br><input type="text" name="feature5"><br>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction is not none %}
+        <h2>Predicted Price: {{ prediction }}</h2>
+    {% endif %}
+</body>
+</html>
